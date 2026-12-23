@@ -1,4 +1,4 @@
-package com.in28minutes;
+package com.in28minutes.ee;
 
 import java.io.IOException;
 
